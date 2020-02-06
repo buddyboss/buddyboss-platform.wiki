@@ -26,4 +26,4 @@ Hook name examples (actions or filters):
 Use [WordPress JS naming conventions](https://developer.wordpress.org/coding-standards/wordpress-coding-standards/javascript/#naming-conventions).
 
 ## CSS and SASS
-Class names in CSS should be prefixed. For existing classes inherited from BuddyPress the prefix is `bp-` and for newer classes added the prefix is `bb-`.
+Class names in CSS should be prefixed. For existing classes inherited from BuddyPress the prefix is `bp-` and for newer classes added the prefix is `bb-`. CSS classes do not impact BuddyPress compatibility. We are using `bb-` for newer classes to make it easier to maintain consistent class names between BuddyBoss Platform and BuddyBoss Theme.
