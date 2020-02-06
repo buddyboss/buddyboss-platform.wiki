@@ -34,5 +34,7 @@ To install BuddyBoss Platform on your WordPress installation to contribute to it
 In your terminal, run this command:
 <pre>$ git clone github.com/buddyboss/buddyboss-platform.git</pre>
 
+Once installed, you will want to switch your HEAD branch to `dev` branch. This is the branch you will fork and do you work from.
+
 ## Install BuddyBoss Theme
 text
