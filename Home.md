@@ -25,7 +25,7 @@ You may also be interested in referencing the following resources:
 </tr>
 <tr>
 <td><strong><a href="https://www.buddyboss.com/roadmap/" rel="nofollow">Development Roadmap</a></strong></td>
-<td>Where we post about future plans and work in progress.</td>
+<td>Where we post about future plans and works in progress.</td>
 </tr>
 <tr>
 <td><strong><a href="https://github.com/buddyboss/buddyboss-platform/blob/master/.github/CONTRIBUTING.md">How to contribute</a></strong></td>
