@@ -13,7 +13,7 @@ While notices are not ideal or attractive, they are just warnings. _Deprecation 
 When we deprecate something in BuddyBoss Platform, we take a few actions to make it clear to developers and to maintain backwards compatibility.
 
 1. We add a docblock to the function/method showing what version the function was deprecated. e.g. `@deprecated 2.x.x`
-2. We add a warning notice using our the WooCommerce `_deprecated_function` function which shows what version, what function, and what replacement is available. For example: 
+2. We add a warning notice using the WordPress `_deprecated_function` function which shows what version, what function, and what replacement is available. For example: 
 <pre>_deprecated_function( __FUNCTION__, '1.2.3', 'bp_core_get_user_displayname' );</pre>
 3. We remove usage of the deprecated function throughout of codebase.
 
