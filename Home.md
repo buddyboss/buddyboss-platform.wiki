@@ -1,4 +1,4 @@
-The BuddyBoss Platform Wiki is where we place our developer focused documentation for the core BuddyBoss Platform project. Note that our platform is free and open source, while our [paid theme](https://www.buddyboss.com/pricing/) is privately maintained. See the links on the right side of the page to navigate.
+The BuddyBoss Platform Wiki is where we place our developer focused documentation for the core BuddyBoss Platform project. Note that our platform is completely free and open source, while our [paid theme](https://www.buddyboss.com/pricing/) is privately maintained.  See the links on the right side of the page to navigate.
 
 You may also be interested in referencing the following resources:
 
