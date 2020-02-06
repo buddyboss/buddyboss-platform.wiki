@@ -19,8 +19,9 @@ You may also be interested in referencing the following resources:
 <td>Automagically generated from our source code.</td>
 </tr>
 <tr>
-<td><strong><a href="https://docs.woocommerce.com/" rel="nofollow">End-user Documentation</a></strong></td>
-<td>https://www.buddyboss.com/resources/docs/</td>
+<td><strong><a href="https://www.buddyboss.com/resources/docs/" rel="nofollow">End-user Documentation</a></strong></td>
+<td>Docs for users, including documentation and video tutorials.
+</td>
 </tr>
 <tr>
 <td><strong><a href="https://woocommerce.wordpress.com" rel="nofollow">The Development Blog</a></strong></td>
