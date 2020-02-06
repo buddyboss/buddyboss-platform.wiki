@@ -16,5 +16,6 @@
 **Resources**
 * [Code Reference](https://www.buddyboss.com/resources/reference/)
 * [End-user documentation](https://www.buddyboss.com/resources/docs/)
-* [Release Notes](https://www.buddyboss.com/resources/buddyboss-platform-releases/)
+* [Platform Release Notes](https://www.buddyboss.com/resources/buddyboss-platform-releases/)
+* [Theme Release Notes](https://www.buddyboss.com/resources/buddyboss-theme-releases/)
 * [Development Roadmap](https://www.buddyboss.com/roadmap/)
