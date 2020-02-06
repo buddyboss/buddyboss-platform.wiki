@@ -30,7 +30,7 @@ The function or method itself is not removed from the codebase. This preserves b
 
 If an extension or theme uses a deprecated function, you may see a warning like the following example:
 
-<pre>example</pre>
+<pre>Notice: bp_core_get_member_display_name is deprecated since version 1.2.3! Use bp_core_get_user_displayname instead. in /srv/www/wordpress-default/wp-includes/functions.php on line 3783</pre>
 
 This tells you what is deprecated, when, where, and what replacement is available.
 
