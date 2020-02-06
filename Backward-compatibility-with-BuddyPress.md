@@ -1,7 +1,7 @@
 ## Table of Contents
-* BuddyPress compatibility
-* Function versioning
-* BuddyPress add-on settings
+* [BuddyPress compatibility](https://github.com/buddyboss/buddyboss-platform/wiki/Backward-compatibility-with-BuddyPress#buddypress-compatibility)
+* [Function versioning](https://github.com/buddyboss/buddyboss-platform/wiki/Backward-compatibility-with-BuddyPress#function-versioning)
+* [BuddyPress add-on settings](https://github.com/buddyboss/buddyboss-platform/wiki/Backward-compatibility-with-BuddyPress#buddypress-add-on-settings)
 
 ## BuddyPress compatibility
 
