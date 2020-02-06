@@ -1,4 +1,4 @@
-The BuddyBoss Wiki is where we place our developer focused documentation for the core BuddyBoss Platform project. See the links on the right side of the page to navigate.
+The BuddyBoss Platform Wiki is where we place our developer focused documentation for the core BuddyBoss Platform project. See the links on the right side of the page to navigate.
 
 You may also be interested in referencing the following resources:
 
