@@ -13,3 +13,7 @@ Our initial fork of BuddyPress was created from BuddyPress [Version 3.1.0](https
 The functions in the original BuddyPress plugin were commented to show when they were first added, written as `@since [version]`. When we forked BuddyPress, we changed all of these function comments to read as `@since BuddyPress [version]` to avoid confusion, as newer BuddyBoss functions may have a lower version number than years old BuddyPress functions.
 
 Whenever adding new functions to BuddyBoss Platform, they should be commented as `@since BuddyBoss [version]`. This way as time goes on, it will be clear where each function came from. If you update a function that was inherited from BuddyPress, you can leave the `@since BuddyPress [version]` and add `@updated BuddyBoss [version]` on the next line below.
+
+## BuddyPress add-on settings
+
+Many existing BuddyPress plugins added their settings into Settings > BuddyPress > Options. If those plugins are activated with BuddyBoss Platform, those same settings should display automatically at BuddyBoss > Integrations > BuddyPress Plugins.
