@@ -21,4 +21,4 @@ When changing the JS files, please only edit unminified files (i.e. the readable
 
 To get the minified JS files, run task `grunt` in Terminal. This will automatically generate all of the minified JS files and also CSS and .POT files.
 
-To ensure you can test your changes, run with `SCRIPT_DEBUG` turned on, i.e. add `define( 'SCRIPT_DEBUG', true );` to your wp-config.php file.
+To ensure you can test your changes, run with `SCRIPT_DEBUG` turned on, i.e. add `define( 'SCRIPT_DEBUG', true );` to your wp-config.php file. If `SCRIPT_DEBUG` is turned on, you will only be loading `.js` files. If it is turned off, then you will only be loading `.min.js` files.
