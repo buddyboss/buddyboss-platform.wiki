@@ -27,8 +27,8 @@ You may also be interested in referencing the following resources:
 <td>Where we post about new features and work we're doing on core.</td>
 </tr>
 <tr>
-<td><strong><a href="https://github.com/woocommerce/woocommerce/blob/master/.github/CONTRIBUTING.md">How to contribute</a></strong></td>
-<td>How to contribute to WooCommerce core.</td>
+<td><strong><a href="https://github.com/buddyboss/buddyboss-platform/blob/master/.github/CONTRIBUTING.md">How to contribute</a></strong></td>
+<td>How to contribute to BuddyBoss Platform core.</td>
 </tr>
 </tbody>
 </table>
