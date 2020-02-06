@@ -21,11 +21,11 @@ You may also be interested in referencing the following resources:
 </tr>
 <tr>
 <td><strong><a href="https://www.buddyboss.com/resources/buddyboss-platform-releases/" rel="nofollow">Release Notes</a></strong></td>
-<td>Check the features and changed files from each release.</td>
+<td>Check out the features and changed files from each release.</td>
 </tr>
 <tr>
-<td><strong><a href="https://woocommerce.wordpress.com" rel="nofollow">The Development Blog</a></strong></td>
-<td>Where we post about new features and work we're doing on core.</td>
+<td><strong><a href="https://www.buddyboss.com/roadmap/" rel="nofollow">The Development Roadmap</a></strong></td>
+<td>Where we post about future plans and work in progress.</td>
 </tr>
 <tr>
 <td><strong><a href="https://github.com/buddyboss/buddyboss-platform/blob/master/.github/CONTRIBUTING.md">How to contribute</a></strong></td>
