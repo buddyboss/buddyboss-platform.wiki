@@ -20,7 +20,7 @@ You may also be interested in referencing the following resources:
 </tr>
 <tr>
 <td><strong><a href="https://docs.woocommerce.com/" rel="nofollow">End-user Documentation</a></strong></td>
-<td>Docs for users, including documentation for extensions.</td>
+<td>https://www.buddyboss.com/resources/docs/</td>
 </tr>
 <tr>
 <td><strong><a href="https://woocommerce.wordpress.com" rel="nofollow">The Development Blog</a></strong></td>
