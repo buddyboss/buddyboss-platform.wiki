@@ -21,7 +21,7 @@ You may also be interested in referencing the following resources:
 </tr>
 <tr>
 <td><strong><a href="https://www.buddyboss.com/resources/buddyboss-platform-releases/" rel="nofollow">Release Notes</a></strong></td>
-<td>Check out the features and changed files from each release.</td>
+<td>View the features and changed files from each release.</td>
 </tr>
 <tr>
 <td><strong><a href="https://www.buddyboss.com/roadmap/" rel="nofollow">The Development Roadmap</a></strong></td>
