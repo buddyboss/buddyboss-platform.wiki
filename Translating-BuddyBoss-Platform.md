@@ -1,4 +1,7 @@
 ## Translating BuddyBoss
+If you are a native speaker of a non-English language, we encourage you to submit your language translations to us and we will include them in the official product! You will be helping out other business owners who speak your language, and if multiple people are improving the same language file then you will benefit from it also. We at BuddyBoss don't speak every language, so we depend heavily on volunteers for translating our products.
+
+To check if BuddyBoss is available in your language, just go here:
 
 ## Translating Video Tutorials
 
