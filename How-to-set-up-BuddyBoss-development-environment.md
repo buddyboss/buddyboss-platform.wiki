@@ -33,7 +33,8 @@ To install BuddyBoss Platform on your WordPress installation, necessary in order
 
 1. Open Terminal.
 2. Change the current working directory to wp-content/plugins in your WordPress installation.
-3. Type the following into Terminal: `$ git clone https://github.com/buddyboss/buddyboss-platform.git`
+3. Type the following into Terminal:
+<pre>$ git clone https://github.com/buddyboss/buddyboss-platform.git</pre>
 4. Press **Enter**. Your local clone will be created.
 5. If everything worked as expected, you should see BuddyBoss Platform listed as a plugin in your WordPress admin.
 
