@@ -47,7 +47,7 @@ To install BuddyBoss Platform dependencies (this includes Grunt that is used to 
 
 To automatically rebuild the assets whenever a JS or SCSS file is modified run:
 
-<pre>grunt</pre>
+<pre>$ grunt</pre>
 
 ## Install BuddyBoss Theme
 BuddyBoss Platform is theme independent, meaning you can run it with any WordPress theme and it should work. However it is recommended to use it with our BuddyBoss Theme, which has been designed to style every output from BuddyBoss Platform perfectly. 
