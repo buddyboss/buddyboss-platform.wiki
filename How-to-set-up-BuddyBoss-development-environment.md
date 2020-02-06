@@ -4,6 +4,7 @@ This page will guide you through the process of setting up BuddyBoss Platform de
 * [Pre-requisites](https://github.com/buddyboss/buddyboss-platform/wiki/How-to-set-up-BuddyBoss-development-environment#pre-requisites)
 * [Configure a local WordPress instance](https://github.com/buddyboss/buddyboss-platform/wiki/How-to-set-up-BuddyBoss-development-environment#configure-a-local-wordpress-instance)
 * [Clone BuddyBoss Platform repository](https://github.com/buddyboss/buddyboss-platform/wiki/How-to-set-up-BuddyBoss-development-environment#clone-buddyboss-platform-repository)
+* [Install dependencies and generate assets](https://github.com/buddyboss/buddyboss-platform/wiki/How-to-set-up-BuddyBoss-development-environment#install-dependencies-and-generate-assets)
 * [Install BuddyBoss Theme](https://github.com/buddyboss/buddyboss-platform/wiki/How-to-set-up-BuddyBoss-development-environment#install-buddyboss-theme)
 
 ## Pre-requisites
