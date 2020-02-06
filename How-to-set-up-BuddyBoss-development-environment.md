@@ -25,6 +25,7 @@ To configure our local WordPress instance, you will need to:
 5. Run wp-admin/install.php and follow the instructions to install WordPress.
 6. If everything worked as expected, you should have a WordPress installation on your localhost.
 
+You can optionally install the Imagick and libreoffice PHP extensions in your local server. These will be required for some features in our upcoming Documents feature.
 
 
 ## Clone BuddyBoss Platform repository
