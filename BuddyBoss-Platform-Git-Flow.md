@@ -6,4 +6,18 @@
 * Once finalized, the release branch will be merged into **Master** branch.
 * Tags get created from Master branch when ready to deploy.
 
+## Branch naming
+
+Prefixes determine the type of branch, and include:
+
+* fix/
+* feature/
+
+When creating a **fix branch**, use the correct prefix and the Issue number. Example:
+
+<pre>fix/12345</pre>
+
+Alternatively you can summarize the change:
+
+<pre>fix/activity-like-button</pre>
 
