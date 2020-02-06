@@ -52,7 +52,7 @@ To automatically rebuild the assets whenever a JS or SCSS file is modified run:
 ## Install BuddyBoss Theme
 BuddyBoss Platform is theme independent, meaning you can run it with any WordPress theme and it should work. However it is recommended to use it with our BuddyBoss Theme, which has been designed to style every output from BuddyBoss Platform perfectly. 
 
-You can and should test BuddyBoss Platform with other generic themes, but keep in mind that most customers will be using the BuddyBoss Theme with it. If your code fix requires changes in the BuddyBoss Theme, you will want to note this in your [pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests) so that our team can update the theme internally before merging your pull request.
+You can and should test BuddyBoss Platform with other generic themes, but keep in mind that most customers will be using the BuddyBoss Theme with it. If your code fix requires changes in the BuddyBoss Theme, you will want to note this in your [pull request](https://github.com/buddyboss/buddyboss-platform/wiki/Submitting-Pull-Requests) so that our team can update the theme internally before merging your pull request.
 
 To install BuddyBoss Theme, you will need to:
 
