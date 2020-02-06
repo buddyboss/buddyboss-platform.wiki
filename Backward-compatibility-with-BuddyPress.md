@@ -26,4 +26,6 @@ Many existing BuddyPress add-ons store their options at Settings > BuddyPress > 
 
 ## Spoofing BuddyPress add-ons
 
-Many existing BuddyPress add-ons check first if BuddyPress is activated. If the plugin determines that BuddyPress is disabled then it will not be allowed to activate. Almost all of these plugins would work fine out of the box with BuddyBoss Platform, except that they do not recognize BuddyPress as being activated. The solution to this unfortunate situation is that we have added various methods to "spoof" these plugins so they will activate with BuddyBoss Platform. They do not all use the same method to check for BuddyPress activation, so we have had to introduce several spoofing methods. If a plugin doesn't activate properly it might indicate a bug or plugin conflict.
+Many existing BuddyPress add-ons check first if BuddyPress is activated. If the plugin determines that BuddyPress is disabled then it will not be allowed to activate. Almost all of these plugins would work fine out of the box with BuddyBoss Platform, except that they do not recognize BuddyPress as being activated. 
+
+The solution to this unfortunate situation is that we have added various methods to "spoof" these plugins so they will activate with BuddyBoss Platform. They do not all use the same method to check for BuddyPress activation, so we have had to introduce several spoofing methods. If a plugin doesn't activate properly it might indicate a bug or plugin conflict.
