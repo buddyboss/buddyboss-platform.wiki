@@ -11,12 +11,8 @@ You may also be interested in referencing the following resources:
 </thead>
 <tbody>
 <tr>
-<td><strong><a href="http://woocommerce.github.io/woocommerce-rest-api-docs/" rel="nofollow">REST API Documentation</a></strong></td>
-<td>Covers our latest REST API and legacy versions v1, v2 and v3.</td>
-</tr>
-<tr>
-<td><strong><a href="https://docs.woocommerce.com/wc-apidocs/index.html" rel="nofollow">Internal API Documentation</a></strong></td>
-<td>Automagically generated from our source code.</td>
+<td><strong><a href="https://www.buddyboss.com/resources/reference/" rel="nofollow">Code Reference</a></strong></td>
+<td>Automatically generated from our source code.</td>
 </tr>
 <tr>
 <td><strong><a href="https://www.buddyboss.com/resources/docs/" rel="nofollow">End-user Documentation</a></strong></td>
