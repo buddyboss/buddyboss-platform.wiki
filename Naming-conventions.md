@@ -7,8 +7,8 @@
 BuddyBoss Platform follows WordPress PHP naming conventions. On top of that, function, class, and hook names should be prefixed. For functions the prefix is `bp_`, for classes is `class-bp-COMPONENT_NAME_` and for hooks is `bp_`.
 
 Function name examples:
-* `wc_get_product()`
-* `wc_is_active_theme()`
+* `bp_is_active()`
+* `bp_get_version()`
 
 Class name examples:
 * `WC_Breadcrumb`
