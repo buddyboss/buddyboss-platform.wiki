@@ -1,3 +1,8 @@
+## Table of Contents
+* BuddyPress compatibility
+* Function versioning
+* BuddyPress add-on settings
+
 ## BuddyPress compatibility
 
 BuddyBoss Platform was originally forked from the open source project [BuddyPress](https://buddypress.org/) and it is important that we maintain backward compatibility with BuddyPress as much as possible. 
