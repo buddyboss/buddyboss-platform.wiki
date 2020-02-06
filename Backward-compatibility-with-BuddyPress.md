@@ -21,4 +21,4 @@ Whenever adding new functions to BuddyBoss Platform, they should be commented as
 
 ## BuddyPress add-on settings
 
-Many existing BuddyPress add-on plugins store their options at Settings > BuddyPress > Options. If those plugins are activated with BuddyBoss Platform, those same settings should display automatically at BuddyBoss > Integrations > BuddyPress Plugins.
+Many existing BuddyPress add-on plugins store their options at Settings > BuddyPress > Options. If those plugins are activated with BuddyBoss Platform, those same settings should display at BuddyBoss > Integrations > BuddyPress Plugins. This _should_ happen automatically.
