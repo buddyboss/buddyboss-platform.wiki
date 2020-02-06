@@ -2,7 +2,7 @@
 
 BuddyBoss Platform was originally forked from the open source project [BuddyPress](https://buddypress.org/) and it is important that we maintain backward compatibility with BuddyPress as much as possible. 
 
-The overriding philosophy is that any existing BuddyPress site should be able to easily switch to BuddyBoss Platform, and continue to work as normal with minimal effort. They might need to adjust some admin options, and update their theme, but nothing beyond that. This requires that data from BuddyPress continues to work when a user switches to BuddyBoss Platform. This also requires that most existing BuddyPress plugins will continue to work with BuddyBoss Platform. 
+The overriding philosophy is that any existing BuddyPress site should be able to easily switch to BuddyBoss Platform, and continue to work as normal with minimal effort. The site owner may need to adjust some admin options, and update their theme, but nothing beyond that. This requires that data from BuddyPress continues to work when a user switches to BuddyBoss Platform. This also requires that most existing BuddyPress plugins continue to work with BuddyBoss Platform. 
 
 For these reasons, most of the naming schemes for functions, classes, hooks, and templates are intentionally kept the same as in BuddyPress. Read our [Naming Conventions document](https://github.com/buddyboss/buddyboss-platform/wiki/Naming-conventions) for more information.
 
