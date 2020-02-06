@@ -17,6 +17,8 @@ For further details on how to set up `grunt`, see the section on [how to install
 
 ## JavaScript
 
-When changing the JS files, please only edit unminified files (i.e. the readable JS files). If you edit the minified JS files directly, then when we run `grunt` all of your edits will be lost.
+When changing the JS files, please only edit unminified files (i.e. the readable JS files). If you edit the minified JS files directly, then when we run `grunt` all of your edits will be lost. 
+
+To get the minified JS files, run task `grunt` in Terminal. This will automatically generate all of the minified JS files and also CSS and .POT files.
 
 To ensure you can test your changes, run with `SCRIPT_DEBUG` turned on, i.e. add `define( 'SCRIPT_DEBUG', true );` to your wp-config.php file.
