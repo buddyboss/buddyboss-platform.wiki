@@ -41,7 +41,7 @@ To install BuddyBoss Platform on your WordPress installation, you need to decide
 Once installed, your HEAD branch should be automatically set to `dev` branch. This is the branch you will fork and then do you work from. Learn more about our [Git Flow](https://github.com/buddyboss/buddyboss-platform/wiki/BuddyBoss-Platform-Git-Flow) process.
 
 ## Install dependencies and generate assets
-To install BuddyBoss Platform dependencies (this includes Grunt that is used to generated minified versions of the SCSS and JS files), navigate in Terminal to the `buddyboss-platform` repository directory, then run:
+To install BuddyBoss Platform dependencies (this includes Grunt that is used to generated minified versions of the SCSS and JS files), navigate in Terminal to your `buddyboss-platform` repository directory, then run:
 
 <pre>$ npm install</pre>
 
