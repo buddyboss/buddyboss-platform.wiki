@@ -13,11 +13,11 @@ Prefixes determine the type of branch, and include:
 * fix/
 * feature/
 
-When creating a **fix branch**, use the correct prefix and the Issue number. Example:
-
-<pre>fix/12345</pre>
-
-Alternatively you can summarize the change:
+When creating a **fix branch**, use the correct prefix and summarize the change. Example:
 
 <pre>fix/activity-like-button</pre>
+
+Alternatively you can reference the Issue number:
+
+<pre>fix/12345</pre>
 
