@@ -1,6 +1,8 @@
 **Contribution**
 * [Set up development environment](https://github.com/buddyboss/buddyboss-platform/wiki/How-to-set-up-BuddyBoss-development-environment)
 * [Our Git Flow](https://github.com/buddyboss/buddyboss-platform/wiki/BuddyBoss-Platform-Git-Flow)
+* Submitting Issues
+* Submitting Pull Requests
 * [SCSS and JS minification](https://github.com/buddyboss/buddyboss-platform/wiki/Minification-of-SCSS-and-JS)
 * [Naming conventions](https://github.com/buddyboss/buddyboss-platform/wiki/Naming-conventions)
 * [Core Testing Checklist](https://github.com/buddyboss/buddyboss-platform/wiki/Core-Testing-Checklist)
