@@ -41,7 +41,9 @@ To install BuddyBoss Platform on your WordPress installation, necessary in order
 Once installed, you will want to switch your HEAD branch to `dev` branch. This is the branch you will fork and then do you work from. Learn more about our [Git Flow](https://github.com/buddyboss/buddyboss-platform/wiki/BuddyBoss-Platform-Git-Flow) process.
 
 ## Install BuddyBoss Theme
-BuddyBoss Platform is theme independent, meaning you can run it with any WordPress theme and it should work. However it is recommended to use it with our BuddyBoss Theme, which has been designed to style every output from BuddyBoss Platform perfectly. You can and should test it with other themes, but keep in mind that most customers will be using the BuddyBoss Theme with it. If your code fix requires changes in the theme you will want to note this in your Pull Request so we can fix  update theme internally.
+BuddyBoss Platform is theme independent, meaning you can run it with any WordPress theme and it should work. However it is recommended to use it with our BuddyBoss Theme, which has been designed to style every output from BuddyBoss Platform perfectly. 
+
+You can and should test BuddyBoss Platform with other generic themes, but keep in mind that most customers will be using the BuddyBoss Theme with it. If your code fix requires changes in the BuddyBoss Theme, you will want to note this in your [pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests) so that our team can update theme internally before merging your pull request.
 
 To install BuddyBoss Theme, you will need to:
 
