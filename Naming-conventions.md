@@ -26,4 +26,4 @@ Hook name examples (actions or filters):
 Use [WordPress JS naming conventions](https://developer.wordpress.org/coding-standards/wordpress-coding-standards/javascript/#naming-conventions).
 
 ## CSS and SASS
-dummy
+Class names in CSS should be prefixed. For existing classes inherited from BuddyPress the prefix is `bp-` and for newer classes added the prefix is `bb-`.
