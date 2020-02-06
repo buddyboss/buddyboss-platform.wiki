@@ -27,7 +27,6 @@ To configure our local WordPress instance, you will need to:
 
 You can optionally install the [Imagick](https://www.php.net/manual/en/book.imagick.php) and [libreoffice](https://www.libreoffice.org/download/download/) PHP extensions in your local server. These will be required for some advanced features in our upcoming [Documents](https://github.com/buddyboss/buddyboss-platform/issues/266) component.
 
-
 ## Clone BuddyBoss Platform repository
 To install BuddyBoss Platform on your WordPress installation, necessary in order to contribute to its code base, you will first need to clone the repository into your local server. For additional guidance, see this [Github document](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository) on how to clone a repository.
 
@@ -38,7 +37,7 @@ To install BuddyBoss Platform on your WordPress installation, necessary in order
 4. Press **Enter**. Your local clone will be created.
 5. If everything worked as expected, you should see BuddyBoss Platform listed as a plugin in your WordPress admin.
 
-Once installed, you will want to switch your HEAD branch to `dev` branch. This is the branch you will fork and then do you work from. Learn more about our [Git Flow](https://github.com/buddyboss/buddyboss-platform/wiki/BuddyBoss-Platform-Git-Flow) process.
+Once installed, your HEAD branch should be automatically set to `dev` branch. This is the branch you will fork and then do you work from. Learn more about our [Git Flow](https://github.com/buddyboss/buddyboss-platform/wiki/BuddyBoss-Platform-Git-Flow) process.
 
 ## Install BuddyBoss Theme
 BuddyBoss Platform is theme independent, meaning you can run it with any WordPress theme and it should work. However it is recommended to use it with our BuddyBoss Theme, which has been designed to style every output from BuddyBoss Platform perfectly. 
