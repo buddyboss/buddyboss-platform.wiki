@@ -1,6 +1,12 @@
 ## SCSS
 When updating SCSS files in the BuddyBoss Platform plugin, please only edit CSS in the **SCSS files**. If you edit the CSS files directly, then when we run `grunt` all of your edits will be lost. CSS edits need to be added into the SCSS files and then auto-compiled into CSS files with the grunt command.
 
+Most of the SCSS files can be found in:
+<pre>
+/buddyboss-platform/src/bp-templates/bp-nouveau/common-styles/
+/buddyboss-platform/src/bp-templates/bp-nouveau/sass/
+</pre>
+
 To get the minified CSS files, run task `grunt` in Terminal. This will automatically generate all of the minified CSS files and also JavaScript and .POT files.
 
 For further details on how to set up `grunt`, see the section on [how to install dependencies and generate assets](https://github.com/buddyboss/buddyboss-platform/wiki/How-to-set-up-BuddyBoss-development-environment#install-dependencies-and-generate-assets) in the guide to set up a BuddyBoss development environment.
