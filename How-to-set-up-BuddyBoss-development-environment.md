@@ -29,7 +29,7 @@ To configure our local WordPress instance, you will need to:
 You can optionally install the [Imagick](https://www.php.net/manual/en/book.imagick.php) and [libreoffice](https://www.libreoffice.org/download/download/) PHP extensions in your local server. These will be required for some advanced features in our upcoming [Documents](https://github.com/buddyboss/buddyboss-platform/issues/266) component.
 
 ## Clone BuddyBoss Platform repository
-To install BuddyBoss Platform on your WordPress installation, necessary in order to contribute to its code base, you will first need to clone the repository into your local server. For additional guidance, see this [Github document](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository) on how to clone a repository.
+To install BuddyBoss Platform on your WordPress installation, you need to decide whether you will clone the BuddyBoss Platform repository directly or your BuddyBoss Platform fork. If you plan to contribute to BuddyBoss Platform code base, it is recommended that you create a fork. If needed, see [this GitHub document on how to create a fork](https://help.github.com/en/github/getting-started-with-github/fork-a-repo).
 
 1. Open Terminal.
 2. Change the current working directory to wp-content/plugins in your WordPress installation.
