@@ -29,7 +29,7 @@ You can optionally install the [Imagick](https://www.php.net/manual/en/book.imag
 
 
 ## Clone BuddyBoss Platform repository
-text
+To install BuddyBoss Platform on your WordPress installation so you can contribute to its code base, you will need to clone the repository into your local server. For additional guidance, see this [Github document](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository) on how to clone a repository.
 
 ## Install BuddyBoss Theme
 text
