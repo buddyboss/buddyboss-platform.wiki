@@ -2,7 +2,7 @@
 * [BuddyPress Compatibility](https://github.com/buddyboss/buddyboss-platform/wiki/Naming-conventions#buddypress-compatibility)
 * [PHP](https://github.com/buddyboss/buddyboss-platform/wiki/Naming-conventions#php)
 * [JavaScript](https://github.com/buddyboss/buddyboss-platform/wiki/Naming-conventions#javascript)
-* [CSS and SASS](https://github.com/buddyboss/buddyboss-platform/wiki/Naming-conventions#css-and-sass)
+* [CSS](https://github.com/buddyboss/buddyboss-platform/wiki/Naming-conventions#css)
 
 ## BuddyPress Compatibility
 BuddyBoss Platform was originally forked from the open source project [BuddyPress](https://buddypress.org/). It is important that we maintain backward compatibility with BuddyPress as much as possible. This ensures that data from BuddyPress continues to work when a user switches to BuddyBoss Platform. This also ensures that most BuddyPress plugins will continue to work with BuddyBoss Platform. For these reasons, most of the naming schemes are intentionally kept the same as in BuddyPress. Changing existing function names will break BuddyPress compatibility very quickly and should be avoided. Read our [Backward compatibility with BuddyPress](https://github.com/buddyboss/buddyboss-platform/wiki/Backward-compatibility-with-BuddyPress) document for more information.
@@ -25,5 +25,5 @@ Hook name examples (actions or filters):
 ## JavaScript
 Use [WordPress JS naming conventions](https://developer.wordpress.org/coding-standards/wordpress-coding-standards/javascript/#naming-conventions).
 
-## CSS and SASS
+## CSS
 Class names in CSS should be prefixed to avoid CSS conflicts with other plugins. For existing classes inherited from BuddyPress the prefix is `bp-` and for newer classes added the prefix is `bb-`. CSS classes do not impact BuddyPress compatibility. We are using `bb-` for newer classes to make it easier to maintain consistent class names between BuddyBoss Platform and BuddyBoss Theme.
