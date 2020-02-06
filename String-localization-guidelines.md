@@ -1,6 +1,8 @@
+## Table of Contents
+* Text Instances
+* Testing
 
-
-## String Localization
+## Text Instances
 
 1. All text instances needs to be available for translation.
 2. Use `buddyboss` textdomain in all strings.
