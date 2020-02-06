@@ -38,7 +38,7 @@ To install BuddyBoss Platform on your WordPress installation, necessary in order
 4. Press **Enter**. Your local clone will be created.
 5. If everything worked as expected, you should see BuddyBoss Platform listed as a plugin in your WordPress admin.
 
-Once installed, you will want to switch your HEAD branch to `dev` branch. This is the branch you will fork and then do you work from. Learn more about our [Git process](https://github.com/buddyboss/buddyboss-platform/wiki/BuddyBoss-Platform-Git-Flow).
+Once installed, you will want to switch your HEAD branch to `dev` branch. This is the branch you will fork and then do you work from. Learn more about our [Git Flow](https://github.com/buddyboss/buddyboss-platform/wiki/BuddyBoss-Platform-Git-Flow) process.
 
 ## Install BuddyBoss Theme
 text
