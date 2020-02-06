@@ -1,6 +1,6 @@
 ## Table of Contents
-* SCSS
-* JavaScript
+* [SCSS](https://github.com/buddyboss/buddyboss-platform/wiki/Minification-of-SCSS-and-JS#scss)
+* [JavaScript](https://github.com/buddyboss/buddyboss-platform/wiki/Minification-of-SCSS-and-JS#javascript)
 
 ## SCSS
 When updating SCSS files in the BuddyBoss Platform plugin, please only edit CSS in the **SCSS files**. If you edit the CSS files directly, then when we run `grunt` all of your edits will be lost. CSS edits need to be added into the SCSS files and then auto-compiled into CSS files with the grunt command.
