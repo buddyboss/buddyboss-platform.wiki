@@ -1,6 +1,6 @@
 ## Table of Contents
 * [PHP](https://github.com/buddyboss/buddyboss-platform/wiki/Naming-conventions#php)
-* [JS](https://github.com/buddyboss/buddyboss-platform/wiki/Naming-conventions#js)
+* [JavaScript](https://github.com/buddyboss/buddyboss-platform/wiki/Naming-conventions#javascript)
 * [CSS and SASS](https://github.com/buddyboss/buddyboss-platform/wiki/Naming-conventions#css-and-sass)
 
 ## PHP
@@ -18,7 +18,7 @@ Hook name examples (actions or filters):
 * `bp_register_post_types`
 * `bp_is_username_compatibility_mode`
 
-## JS
+## JavaScript
 Use [WordPress JS naming conventions](https://developer.wordpress.org/coding-standards/wordpress-coding-standards/javascript/#naming-conventions).
 
 ## CSS and SASS
