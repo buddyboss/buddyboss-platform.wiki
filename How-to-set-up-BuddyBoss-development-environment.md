@@ -14,7 +14,7 @@ Before starting, make sure you have the following software installed and working
 
 
 ## Configure a local WordPress instance
-For this guide we will use [MAMP](https://www.mamp.info/en/), which is a local WordPress development environment for macOS. If using Windows you can use [XAMPP](https://www.apachefriends.org/index.html) or [WAMP](http://www.wampserver.com/en/) and if using Linux you can use [LAMP](https://www.linux.com/tutorials/easy-lamp-server-installation/). But it is worth noting that it is possible to set up a WordPress development environment using several other stacks. Just make sure your local development environment is able to run MySQL and PHP, so we can run a local WordPress instance and install BuddyBoss Platform in it.
+For this guide we will use [MAMP](https://www.mamp.info/en/), which is a local WordPress development environment for macOS. If using Windows you can use [XAMPP](https://www.apachefriends.org/index.html) or [WAMP](http://www.wampserver.com/en/), and if using Linux you can use [LAMP](https://www.linux.com/tutorials/easy-lamp-server-installation/). But it is worth noting that it is possible to set up a WordPress development environment using several other stacks. Just make sure your local development environment is able to run MySQL and PHP, so we can run a local WordPress instance and install BuddyBoss Platform in it.
 
 ## Clone BuddyBoss Platform repository
 text
