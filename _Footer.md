@@ -1,2 +1,2 @@
-[BuddyBoss Platform](https://www.buddyboss.com/platform/) is an open source social networking platform for WordPress, built by the super awesome development team at [BuddyBoss](https://www.buddyboss.com/).
+[BuddyBoss Platform](https://www.buddyboss.com/platform/) is an open source social networking platform for WordPress, built by the super awesome development team at [BuddyBoss](https://www.buddyboss.com/). ![](https://github.com/buddyboss/buddyboss-platform/raw/master/.github/buddyboss-icon.png)
 
