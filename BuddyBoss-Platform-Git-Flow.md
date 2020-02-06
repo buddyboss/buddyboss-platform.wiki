@@ -1,5 +1,6 @@
 ## Table of Contents
-
+* [Branches](https://github.com/buddyboss/buddyboss-platform/wiki/BuddyBoss-Platform-Git-Flow#branches)
+* [Branch naming](https://github.com/buddyboss/buddyboss-platform/wiki/BuddyBoss-Platform-Git-Flow#branch-naming)
 
 ## Branches
 
