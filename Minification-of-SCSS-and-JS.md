@@ -3,3 +3,5 @@ When updating SCSS files in the BuddyBoss Platform plugin, please only edit CSS 
 
 To get the minified CSS files, run task `grunt` in Terminal. This will automatically generate all of the minified CSS files and also JavaScript and .POT files.
 
+For further details on how to set up `grunt`, see the section on [how to install dependencies and generate assets](https://github.com/buddyboss/buddyboss-platform/wiki/How-to-set-up-BuddyBoss-development-environment#install-dependencies-and-generate-assets) in the guide to set up a BuddyBoss development environment.
+
