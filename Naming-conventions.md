@@ -15,8 +15,8 @@ Class name examples:
 * `class-bp-component.php`
 
 Hook name examples (actions or filters):
-* `dummy`
-* `dummy`
+* `bp_register_post_types`
+* `bp_is_username_compatibility_mode`
 
 ## JS
 Use [WordPress JS naming conventions](https://developer.wordpress.org/coding-standards/wordpress-coding-standards/javascript/#naming-conventions).
