@@ -19,7 +19,7 @@ While notices are not ideal or attractive, they are just warnings. _Deprecation 
 
 When we deprecate something in BuddyBoss Platform, we take a few actions to make it clear to developers and to maintain backwards compatibility.
 
-**1.** We add a warning notice using the WordPress function `_deprecated_function` which shows what version, what function, and what replacement is available. For example: 
+**1. We add a warning notice using the WordPress function `_deprecated_function` which shows what version, what function, and what replacement is available. For example:**
 <pre>_deprecated_function( __FUNCTION__, '1.2.3', 'bp_core_get_user_displayname' );</pre>
 **2.** We remove usage of the deprecated function from the main source code, and copy it over to [/src/bp-core/deprecated/](https://github.com/buddyboss/buddyboss-platform/tree/master/src/bp-core/deprecated) directory. 
 * If the function was originally from BuddyPress it is moved into the [/buddypress/](https://github.com/buddyboss/buddyboss-platform/tree/master/src/bp-core/deprecated/buddypress) directory.
