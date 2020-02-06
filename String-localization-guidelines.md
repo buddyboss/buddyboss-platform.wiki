@@ -1,6 +1,6 @@
 ## Table of Contents
-* Text Instances
-* Testing
+* [Text Instances](https://github.com/buddyboss/buddyboss-platform/wiki/String-localization-guidelines#text-instances)
+* [Testing](https://github.com/buddyboss/buddyboss-platform/wiki/String-localization-guidelines#testing)
 
 ## Text Instances
 
