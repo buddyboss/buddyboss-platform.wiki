@@ -19,7 +19,7 @@ For this guide we will use [MAMP](https://www.mamp.info/en/), which is a local W
 To configure our local WordPress instance, you will need to:
 
 1. Install [MAMP](https://www.mamp.info/en/) (or your operating system alternative)
-2. Create a new database
+2. Create a new database.
 3. Download WordPress from [wordpress.org](https://wordpress.org/download/) and extract the files to a new folder.
 4. Rename the `wp-config-sample.php` file to `wp-config.php` and update the database details according to your local server.
 5. Run wp-admin/install.php and follow the instructions to install WordPress.
@@ -29,14 +29,15 @@ You can optionally install the [Imagick](https://www.php.net/manual/en/book.imag
 
 
 ## Clone BuddyBoss Platform repository
-To install BuddyBoss Platform on your WordPress installation, necessary in order to contribute to its code base, you will first need to clone the repository into your local server. Make sure to clone the repository into the folder wp-content/plugins in your local WordPress installation. For additional guidance, see this [Github document](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository) on how to clone a repository.
+To install BuddyBoss Platform on your WordPress installation, necessary in order to contribute to its code base, you will first need to clone the repository into your local server. For additional guidance, see this [Github document](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository) on how to clone a repository.
 
-In your terminal, run this command:
-<pre>$ git clone github.com/buddyboss/buddyboss-platform.git</pre>
+1. Open Terminal.
+2. Change the current working directory to wp-content/plugins in your WordPress installation.
+3. Type the following into Terminal: `$ git clone https://github.com/buddyboss/buddyboss-platform.git`
+4. Press **Enter**. Your local clone will be created.
+5. If everything worked as expected, you should see BuddyBoss Platform listed as a plugin in your WordPress admin.
 
 Once installed, you will want to switch your HEAD branch to `dev` branch. This is the branch you will fork and then do you work from. Learn more about our [Git process](https://github.com/buddyboss/buddyboss-platform/wiki/BuddyBoss-Platform-Git-Flow).
-
-If everything worked as expected, you should see BuddyBoss Platform listed as a plugin in your WordPress admin.
 
 ## Install BuddyBoss Theme
 text
