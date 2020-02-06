@@ -1,7 +1,7 @@
 ## Table of Contents
-* Translating BuddyBoss
-* Submitting your translation
-* Credits for your contribution!
+* [Translating BuddyBoss](https://github.com/buddyboss/buddyboss-platform/wiki/Translating-BuddyBoss-Platform#translating-buddyboss)
+* [Submitting your translation](https://github.com/buddyboss/buddyboss-platform/wiki/Translating-BuddyBoss-Platform#submitting-your-translation)
+* [Credits for your contribution!](https://github.com/buddyboss/buddyboss-platform/wiki/Translating-BuddyBoss-Platform#credits-for-your-contribution)
 
 ## Translating BuddyBoss
 If you are a native speaker of a non-English language, we encourage you to submit your language translations to us and we will include them in the official product! You will be helping out other business owners who speak your language, and if multiple people are improving the same language file then you will benefit from it also. We at BuddyBoss don't speak every language, so we depend heavily on volunteers for translating our products.
