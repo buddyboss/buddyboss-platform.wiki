@@ -13,7 +13,7 @@ Prefixes determine the type of branch, and include:
 * fix/
 * feature/
 
-## Fix branch
+### Fix branch
 
 When creating a **fix branch**, use the correct prefix and summarize the change. Example:
 
@@ -23,7 +23,7 @@ Alternatively you can reference the Issue number:
 
 <pre>fix/12345</pre>
 
-## Feature branch
+### Feature branch
 
 When creating a **feature branch**, use the correct prefix and summarize the change. Example:
 
