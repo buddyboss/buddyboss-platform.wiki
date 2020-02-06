@@ -15,11 +15,11 @@ Class name examples:
 * `class-bp-component.php`
 
 Hook name examples (actions or filters):
-* `woocommerce_after_checkout_validation`
-* `woocommerce_get_formatted_order_total`
+* `dummy`
+* `dummy`
 
 ## JS
 Use [WordPress JS naming conventions](https://developer.wordpress.org/coding-standards/wordpress-coding-standards/javascript/#naming-conventions).
 
 ## CSS and SASS
-content
+dummy
