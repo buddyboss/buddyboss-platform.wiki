@@ -20,8 +20,8 @@ To configure our local WordPress instance, you will need to:
 
 1. Install [MAMP](https://www.mamp.info/en/) (or your operating system alternative)
 2. Create a new database
-3. Download WordPress from wordpress.org and extract the files to a new folder.
-4. Rename the wp-config-sample.php file to wp-config.php and update the database details according to your local server.
+3. Download WordPress from [wordpress.org](https://wordpress.org/download/) and extract the files to a new folder.
+4. Rename the `wp-config-sample.php` file to `wp-config.php` and update the database details according to your local server.
 5. Run wp-admin/install.php and follow the instructions to install WordPress.
 6. If everything worked as expected, you should have a WordPress installation on your localhost.
 
