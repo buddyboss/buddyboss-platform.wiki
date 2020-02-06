@@ -1,0 +1,1 @@
+This page will guide you through the process of setting up BuddyBoss Platform development environment on your local machine.
