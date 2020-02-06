@@ -21,3 +21,11 @@ Alternatively you can reference the Issue number:
 
 <pre>fix/12345</pre>
 
+When creating a **feature branch**, use the correct prefix and summarize the change. Example:
+
+<pre>feature/awesome-new-component</pre>
+
+Alternatively you can reference the Issue number:
+
+<pre>feature/12345</pre>
+
