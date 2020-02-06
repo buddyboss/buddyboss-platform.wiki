@@ -1,3 +1,10 @@
+## Table of Contents
+* What is deprecation?
+* How do we deprecate functions?
+* What happens when a deprecated function is called?
+
+## What is deprecation?
+
 Deprecation is a method of discouraging usage of a feature, or practice, in favor of something else without breaking backwards compatibility or totally prohibiting its usage.
 
 There are various reasons why a function, method, or feature may be deprecated. To name a few:
