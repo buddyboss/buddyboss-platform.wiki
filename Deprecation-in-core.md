@@ -25,6 +25,7 @@ When we deprecate something in BuddyBoss Platform, we take a few actions to make
 * If the function was originally from BuddyPress it is moved into the [/buddypress/](https://github.com/buddyboss/buddyboss-platform/tree/master/src/bp-core/deprecated/buddypress) directory.
 * If the function was added by BuddyBoss (after we forked BuddyPress) it is moved into the [/buddyboss/](https://github.com/buddyboss/buddyboss-platform/tree/master/src/bp-core/deprecated/buddyboss) directory. 
 * You can easily tell when it was added, as the function's comments will show `@since BuddyPress 1.2.3` or `@since BuddyBoss @1.2.3`.
+
 **3.** We add a docblock to the function/method showing what version the function was deprecated in. For example: `@deprecated BuddyBoss 1.2.3`.
 
 The function or method itself is not removed from the codebase. This preserves backwards compatibility until removed (usually over a year or several major releases into the future).
