@@ -1,7 +1,7 @@
 ## Table of Contents
-* What is deprecation?
-* How do we deprecate functions?
-* What happens when a deprecated function is called?
+* [What is deprecation?](https://github.com/buddyboss/buddyboss-platform/wiki/Deprecation-in-core#what-is-deprecation)
+* [How do we deprecate functions?](https://github.com/buddyboss/buddyboss-platform/wiki/Deprecation-in-core#how-do-we-deprecate-functions)
+* [What happens when a deprecated function is called?](https://github.com/buddyboss/buddyboss-platform/wiki/Deprecation-in-core#what-happens-when-a-deprecated-function-is-called)
 
 ## What is deprecation?
 
