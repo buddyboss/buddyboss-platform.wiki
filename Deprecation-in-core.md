@@ -23,7 +23,10 @@ The function or method itself is not removed from the codebase. This preserves b
 
 If an extension or theme uses a deprecated function, you may see a warning like the following example:
 
+<pre>example</pre>
 
+This tells you what is deprecated, when, where, and what replacement is available.
 
+Notices and warnings are usually shown inline but there are some plugins you can use to collect them and shown nicely in the footer of your site, for example [Query Monitor](https://wordpress.org/plugins/query-monitor/).
 
 
