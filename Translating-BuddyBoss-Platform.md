@@ -4,7 +4,7 @@
 * [Credits for your contribution!](https://github.com/buddyboss/buddyboss-platform/wiki/Translating-BuddyBoss-Platform#credits-for-your-contribution)
 
 ## Translating BuddyBoss
-If you are a native speaker of a non-English language, we encourage you to submit your language translations to us and we will include them in the official product! You will be helping out other business owners who speak your language, and if multiple people are improving the same language file then you will benefit from it also. We at BuddyBoss don't speak every language, so we depend heavily on volunteers for translating our products.
+If you are a native speaker of a non-English language, we encourage you to submit your language translations to us and we will include them in the official product! You will be helping out other business owners who speak your language, and if multiple people are improving the same language file then you will benefit from it also. We at BuddyBoss don't speak every language, and we have customers all over the world, so we depend heavily on volunteers for translating our products.
 
 To check if BuddyBoss is available in your language, you can view the [Languages directory](https://github.com/buddyboss/buddyboss-platform/tree/master/src/languages) in the plugin and see if there is a translation file for your language. To create the first translation file, you can use [Loco Translate](https://wordpress.org/plugins/loco-translate/) by following this [tutorial for translating BuddyBoss Platform](https://www.buddyboss.com/resources/docs/getting-started/translating-buddyboss-platform/). After translating the text, you can check if your translations display properly on the frontend or not.
 
