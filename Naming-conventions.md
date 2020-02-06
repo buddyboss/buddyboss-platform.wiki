@@ -7,7 +7,7 @@
 content
 
 ## JS
-content
+Use [WordPress JS naming conventions](https://developer.wordpress.org/coding-standards/wordpress-coding-standards/javascript/#naming-conventions).
 
 ## CSS and SASS
 content
