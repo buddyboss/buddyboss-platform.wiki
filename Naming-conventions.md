@@ -4,15 +4,15 @@
 * [CSS and SASS](https://github.com/buddyboss/buddyboss-platform/wiki/Naming-conventions#css-and-sass)
 
 ## PHP
-BuddyBoss Platform follows WordPress PHP naming conventions. On top of that, function, class, and hook names should be prefixed. For functions the prefix is `bp_`, for classes is `class-bp-COMPONENT_NAME_` and for hooks is `bp_`.
+BuddyBoss Platform follows WordPress PHP naming conventions. On top of that, function, class, and hook names should be prefixed. For functions the prefix is `bp_`, for classes is `class-bp-COMPONENT_NAME` and for hooks is `bp_`.
 
 Function name examples:
 * `bp_is_active()`
 * `bp_get_version()`
 
 Class name examples:
-* `WC_Breadcrumb`
-* `WC_Cart`
+* `class-bp-admin.php`
+* `class-bp-component.php`
 
 Hook name examples (actions or filters):
 * `woocommerce_after_checkout_validation`
