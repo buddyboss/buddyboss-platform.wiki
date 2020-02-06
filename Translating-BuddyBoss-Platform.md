@@ -1,11 +1,16 @@
+## Table of Contents
+* Translating BuddyBoss
+* Submitting your translation
+* Credits for your contribution!
+
 ## Translating BuddyBoss
 If you are a native speaker of a non-English language, we encourage you to submit your language translations to us and we will include them in the official product! You will be helping out other business owners who speak your language, and if multiple people are improving the same language file then you will benefit from it also. We at BuddyBoss don't speak every language, so we depend heavily on volunteers for translating our products.
 
-To check if BuddyBoss is available in your language, you can view the [Languages directory](https://github.com/buddyboss/buddyboss-platform/tree/master/src/languages) in the plugin and see if there is a translation file for your language.
+To check if BuddyBoss is available in your language, you can view the [Languages directory](https://github.com/buddyboss/buddyboss-platform/tree/master/src/languages) in the plugin and see if there is a translation file for your language. To create the first translation file, you can use [Loco Translate](https://wordpress.org/plugins/loco-translate/) by following this [tutorial for translating BuddyBoss Platform](https://www.buddyboss.com/resources/docs/getting-started/translating-buddyboss-platform/). After translating the text, you can check if your translations display properly on the frontend or not.
 
 ## Submitting your translation
 
-Once you have finished your language translation, just submit the updated file in a pull request. If you want to contribute a language file for the BuddyBoss Theme also, then just upload the file(s) in the description and/or comments of your pull request and let us know.
+Once you have finished your language translations, just submit the updated translation files in a pull request. If you want to contribute a language file for the BuddyBoss Theme also, then just upload the files in the description and/or comments of your pull request and let us know.
 
 ## Credits for your contribution!
 
