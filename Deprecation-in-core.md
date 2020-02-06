@@ -1,4 +1,4 @@
-Deprecation is a method of discouraging usage of a feature, or practice, in favor of something else without breaking backwards compatibility or totally prohibiting its usage. To quote the Wikipedia article on Deprecation:
+Deprecation is a method of discouraging usage of a feature, or practice, in favor of something else without breaking backwards compatibility or totally prohibiting its usage.
 
 There are various reasons why a function, method, or feature may be deprecated. To name a few:
 * We may want to remove a function we do not use any longer.
