@@ -1,5 +1,5 @@
 ## Table of Contents
-* [BuddyPress Compatibility](https://buddypress.org/)
+* [BuddyPress Compatibility](https://github.com/buddyboss/buddyboss-platform/wiki/Naming-conventions#buddypress-compatibility)
 * [PHP](https://github.com/buddyboss/buddyboss-platform/wiki/Naming-conventions#php)
 * [JavaScript](https://github.com/buddyboss/buddyboss-platform/wiki/Naming-conventions#javascript)
 * [CSS and SASS](https://github.com/buddyboss/buddyboss-platform/wiki/Naming-conventions#css-and-sass)
