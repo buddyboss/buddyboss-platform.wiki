@@ -21,4 +21,8 @@ Whenever adding new functions to BuddyBoss Platform, they should be commented as
 
 ## BuddyPress add-on settings
 
-Many existing BuddyPress add-on plugins store their options at Settings > BuddyPress > Options. If those plugins are activated with BuddyBoss Platform, those same settings should automatically display at BuddyBoss > Integrations > BuddyPress Plugins. If this doesn't work automatically it might indicate a bug or plugin conflict.
+Many existing BuddyPress add-ons store their options at Settings > BuddyPress > Options. If those plugins are activated with BuddyBoss Platform, those same settings should automatically display at BuddyBoss > Integrations > BuddyPress Plugins. If this doesn't work automatically it might indicate a bug or plugin conflict.
+
+## Spoofing BuddyPress add-ons
+
+Many existing BuddyPress add-ons check first if BuddyPress is activated. If the plugin determines that BuddyPress is disabled then it will not be allowed to activate. Almost all of these plugins would work fine out of the box with BuddyBoss Platform, except that they do not recognize BuddyPress as being activated. The solution to this unfortunate situation is that we have added various methods to "spoof" these plugins so they will activate with BuddyBoss Platform. They do not all use the same method to check for BuddyPress activation, so we have had to introduce several spoofing methods. If a plugin doesn't activate properly it might indicate a bug or plugin conflict.
