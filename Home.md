@@ -20,6 +20,10 @@ You may also be interested in referencing the following resources:
 </td>
 </tr>
 <tr>
+<td><strong><a href="https://www.buddyboss.com/resources/buddyboss-platform-releases/" rel="nofollow">Release Notes</a></strong></td>
+<td>Check the features and changed files from each release.</td>
+</tr>
+<tr>
 <td><strong><a href="https://woocommerce.wordpress.com" rel="nofollow">The Development Blog</a></strong></td>
 <td>Where we post about new features and work we're doing on core.</td>
 </tr>
