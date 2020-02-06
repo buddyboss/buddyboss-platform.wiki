@@ -59,7 +59,7 @@ To install BuddyBoss Theme, you will need to:
 1. [Purchase](https://www.buddyboss.com/pricing/) the BuddyBoss Theme and download the ZIP files.
 2. Log into your WordPress website and access the admin Dashboard.
 3. Click on Themes -> Add New.
-4. Click Upload, and attach the zip file buddyboss-theme.zip
-5. Click Upload, and attach the zip file buddyboss-theme-child.zip
+4. Click Upload, and attach the zip file `buddyboss-theme.zip`
+5. Click Upload, and attach the zip file `buddyboss-theme-child.zip`
 6. Once both finish uploading, activate the child theme.
 
