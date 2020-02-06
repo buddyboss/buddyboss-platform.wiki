@@ -16,3 +16,7 @@ To get the minified CSS files, run task `grunt` in Terminal. This will automatic
 For further details on how to set up `grunt`, see the section on [how to install dependencies and generate assets](https://github.com/buddyboss/buddyboss-platform/wiki/How-to-set-up-BuddyBoss-development-environment#install-dependencies-and-generate-assets) in the guide to set up a BuddyBoss development environment.
 
 ## JavaScript
+
+When changing the JS files, please only edit unminified files (i.e. the readable JS files). If you edit the minified JS files directly, then when we run `grunt` all of your edits will be lost.
+
+To ensure you can test your changes, run with `SCRIPT_DEBUG` turned on, i.e. add `define( 'SCRIPT_DEBUG', true );` to your wp-config.php file.
