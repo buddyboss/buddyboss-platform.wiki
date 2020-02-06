@@ -10,7 +10,7 @@ To check if BuddyBoss is available in your language, you can view the [Languages
 
 ## Submitting your translation
 
-Once you have finished your language translations, just submit the updated translation files in a pull request. If you want to contribute a language file for the BuddyBoss Theme also, which would be incredibly appreciated, then just upload those files in the description and/or comments of your pull request and let us know (because the BuddyBoss Theme repo is privately maintained).
+Once you have finished your language translations, just submit the updated translation files in a [pull request](https://github.com/buddyboss/buddyboss-platform/wiki/Submitting-Pull-Requests). If you want to contribute a language file for the BuddyBoss Theme also, which would be incredibly appreciated, then just upload those files in the description and/or comments of your pull request and let us know (because the BuddyBoss Theme repo is privately maintained).
 
 ## Credits for your contribution!
 
