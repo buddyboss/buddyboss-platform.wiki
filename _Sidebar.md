@@ -12,3 +12,9 @@
 **Theming**
 * Item
 * Item
+
+**Resources**
+* [Code Reference](https://www.buddyboss.com/resources/reference/)
+* [End-user documentation](https://www.buddyboss.com/resources/docs/)
+* [Release Notes](https://www.buddyboss.com/resources/buddyboss-platform-releases/)
+* [Development Roadmap](https://www.buddyboss.com/roadmap/)
