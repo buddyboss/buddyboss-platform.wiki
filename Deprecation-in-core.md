@@ -39,6 +39,6 @@ If an extension or theme uses a deprecated function, you may see a warning like 
 
 This tells you what is deprecated, when, where, and what replacement is available.
 
-Notices and warnings are usually shown inline but there are some plugins you can use to collect them and shown nicely in the footer of your site, for example [Query Monitor](https://wordpress.org/plugins/query-monitor/).
+Notices and warnings are usually shown inline but there are some plugins you can use to collect them and show them nicely in the footer of your site, for example [Query Monitor](https://wordpress.org/plugins/query-monitor/).
 
 
