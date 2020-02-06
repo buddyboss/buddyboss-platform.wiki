@@ -1,3 +1,6 @@
+## Table of Contents
+
+
 ## Branches
 
 * **Dev** is the branch for all development and should always be the target of [pull requests](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests).
