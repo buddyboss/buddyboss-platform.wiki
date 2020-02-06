@@ -8,3 +8,21 @@ There are various reasons why a function, method, or feature may be deprecated. 
 
 While notices are not ideal or attractive, they are just warnings. _Deprecation warnings do not mean your website is broken, it just serves as a reminder that code will need to be updated._
 
+## How do we deprecate functions?
+
+When we deprecate something in BuddyBoss Platform, we take a few actions to make it clear to developers and to maintain backwards compatibility.
+
+1. We add a docblock to the function/method showing what version the function was deprecated. e.g. `@deprecated 2.x.x`
+2. We add a warning notice using our the WooCommerce `_deprecated_function` function which shows what version, what function, and what replacement is available. For example: `_deprecated_function( __FUNCTION__, '1.2.3', 'bp_core_get_user_displayname' );`
+3. We remove usage of the deprecated function throughout of codebase.
+
+The function or method itself is not removed from the codebase. This preserves backwards compatibility until removed (usually over a year or several major releases into the future).
+
+## What happens when a deprecated function is called?
+
+If an extension or theme uses a deprecated function, you may see a warning like the following example:
+
+
+
+
+
