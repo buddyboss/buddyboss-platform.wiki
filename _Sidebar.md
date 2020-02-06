@@ -4,3 +4,4 @@
 * [SCSS and JS minification](https://github.com/buddyboss/buddyboss-platform/wiki/Minification-of-SCSS-and-JS)
 * [Naming conventions](https://github.com/buddyboss/buddyboss-platform/wiki/Naming-conventions)
 * [Core Testing Checklist](https://github.com/buddyboss/buddyboss-platform/wiki/Core-Testing-Checklist)
+* [String localisation guidelines](https://github.com/buddyboss/buddyboss-platform/wiki/String-localisation-guidelines)
