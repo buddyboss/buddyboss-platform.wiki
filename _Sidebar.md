@@ -10,10 +10,6 @@
 * [Deprecation in core](https://github.com/buddyboss/buddyboss-platform/wiki/Deprecation-in-core)
 * [BuddyPress compatibility](https://github.com/buddyboss/buddyboss-platform/wiki/Backward-compatibility-with-BuddyPress)
 
-**Theming**
-* Item
-* Item
-
 **Resources**
 * [Code Reference](https://www.buddyboss.com/resources/reference/)
 * [End-user documentation](https://www.buddyboss.com/resources/docs/)
