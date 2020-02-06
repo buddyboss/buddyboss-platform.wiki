@@ -3,6 +3,8 @@
 * [JavaScript](https://github.com/buddyboss/buddyboss-platform/wiki/Naming-conventions#javascript)
 * [CSS and SASS](https://github.com/buddyboss/buddyboss-platform/wiki/Naming-conventions#css-and-sass)
 
+BuddyBoss Platform was originally forked from the open source project [BuddyPress](https://buddypress.org/). It is important that we maintain backwards compatibility with BuddyPress as much as possible. This ensures that data from BuddyPress continues to work when a user switches to BuddyBoss Platform. This also ensures that most BuddyPress plugins will continue to work with BuddyBoss Platform. As such, most of the naming schemes are intentionally the same as in BuddyPress.
+
 ## PHP
 BuddyBoss Platform follows WordPress PHP naming conventions. On top of that, function, class, and hook names should be prefixed. For functions the prefix is `bp_` and for classes it is `class-bp-COMPONENT_NAME`. For hooks the prefix is `bp_` but it depends on the function name; a hook will usually have the same name as its function.
 
