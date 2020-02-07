@@ -14,9 +14,9 @@
 * [Creating add-on plugins](https://github.com/buddyboss/buddyboss-platform/wiki/Creating-your-own-BuddyBoss-addon)
 
 **Resources**
-* [Github Project Board](https://github.com/buddyboss/buddyboss-platform/projects/1)
 * [Code Reference](https://www.buddyboss.com/resources/reference/)
 * [End-user documentation](https://www.buddyboss.com/resources/docs/)
 * [Platform Release Notes](https://www.buddyboss.com/resources/buddyboss-platform-releases/)
 * [Theme Release Notes](https://www.buddyboss.com/resources/buddyboss-theme-releases/)
+* [Github Project Board](https://github.com/buddyboss/buddyboss-platform/projects/1)
 * [Development Roadmap](https://www.buddyboss.com/roadmap/)
