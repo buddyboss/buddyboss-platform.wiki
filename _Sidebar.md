@@ -9,6 +9,8 @@
 * [Translating BuddyBoss](https://github.com/buddyboss/buddyboss-platform/wiki/Translating-BuddyBoss-Platform)
 * [Deprecation in core](https://github.com/buddyboss/buddyboss-platform/wiki/Deprecation-in-core)
 * [BuddyPress compatibility](https://github.com/buddyboss/buddyboss-platform/wiki/Backward-compatibility-with-BuddyPress)
+
+**Extending**
 * [Creating add-on plugins](https://github.com/buddyboss/buddyboss-platform/wiki/Creating-your-own-BuddyBoss-addon)
 
 **Resources**
