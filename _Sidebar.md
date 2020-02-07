@@ -9,7 +9,7 @@
 * [Translating BuddyBoss](https://github.com/buddyboss/buddyboss-platform/wiki/Translating-BuddyBoss-Platform)
 * [Deprecation in core](https://github.com/buddyboss/buddyboss-platform/wiki/Deprecation-in-core)
 * [BuddyPress compatibility](https://github.com/buddyboss/buddyboss-platform/wiki/Backward-compatibility-with-BuddyPress)
-* [Create your own add-on plugin](https://github.com/buddyboss/buddyboss-platform/wiki/Creating-your-own-BuddyBoss-addon)
+* [Creating add-on plugins](https://github.com/buddyboss/buddyboss-platform/wiki/Creating-your-own-BuddyBoss-addon)
 
 **Resources**
 * [Code Reference](https://www.buddyboss.com/resources/reference/)
