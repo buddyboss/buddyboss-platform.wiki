@@ -10,7 +10,7 @@
 * [Deprecation in core](https://github.com/buddyboss/buddyboss-platform/wiki/Deprecation-in-core)
 * [BuddyPress compatibility](https://github.com/buddyboss/buddyboss-platform/wiki/Backward-compatibility-with-BuddyPress)
 
-**BuddyBoss Add-ons**
+**Add-ons**
 * [Creating add-on plugins](https://github.com/buddyboss/buddyboss-platform/wiki/Creating-your-own-BuddyBoss-addon)
 
 **Resources**
