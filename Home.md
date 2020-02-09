@@ -13,8 +13,8 @@ You may also be interested in referencing the following resources:
 </thead>
 <tbody>
 <tr>
-<td><strong><a href="https://github.com/buddyboss/buddyboss-platform/projects/1" rel="nofollow">Github Project</a></strong></td>
-<td>Kanban board tracking all issues and pull requests.</td>
+<td><strong><a href="https://github.com/buddyboss/buddyboss-platform/projects/1" rel="nofollow">Github Project Board</a></strong></td>
+<td>Project board tracking all issues and pull requests.</td>
 </tr>
 <tr>
 <td><strong><a href="https://www.buddyboss.com/resources/reference/" rel="nofollow">Code Reference</a></strong></td>
