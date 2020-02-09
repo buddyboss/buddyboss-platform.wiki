@@ -7,6 +7,15 @@ We have three types of issues:
 
 ## Bug Report
 
+Most issues submitted will be Bug Reports. To qualify as a bug, the issue needs to meet the following requirements:
+* Something in the core BuddyBoss Platform is not working as expected
+* The issue is only reproducible with BuddyBoss Platform activated
+* The issue also occurs when BuddyBoss Theme is disabled
+
+Please use [this form](https://github.com/buddyboss/buddyboss-platform/issues/new?assignees=&labels=bug&template=2-bug-report.md&title=) to submit a bug report.
+
+
+
 ## New Enhancement
 
 ## New Feature (Scoped)
