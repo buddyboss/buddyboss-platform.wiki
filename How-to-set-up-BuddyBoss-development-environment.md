@@ -1,4 +1,4 @@
-This page will guide you through the process of setting up BuddyBoss Platform development environment on your local machine.
+This page will guide you through the process of setting up your BuddyBoss Platform development environment on your local machine.
 
 ## Table of Contents
 * [Pre-requisites](https://github.com/buddyboss/buddyboss-platform/wiki/How-to-set-up-BuddyBoss-development-environment#pre-requisites)
