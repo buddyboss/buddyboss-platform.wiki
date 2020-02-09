@@ -3,15 +3,13 @@ Github uses [Issues](https://help.github.com/en/github/managing-your-work-on-git
 We have three types of issues:
 * Bug Report
 * New Enhancement
-* New Feature Request
+* New Feature (Scoped)
 
 ## Bug Report
 
 ## New Enhancement
 
-## New Feature Request
-
-## Feature Requests
+## New Feature (Scoped)
 
 We love hearing your suggestions, as most of our product development is based on user feedback. However we do not want to be logging feature requests in Github, as we receive a huge amount of requests and it will clutter our project board and make it more difficult to sort through issues. The new features that do get added to this repository are the ones that have been validated by our team and then scoped with proper detail for developers.
 
