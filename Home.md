@@ -18,7 +18,7 @@ You may also be interested in referencing the following resources:
 </tr>
 <tr>
 <td><strong><a href="https://www.buddyboss.com/resources/docs/" rel="nofollow">End-user Documentation</a></strong></td>
-<td>Docs for users, including documentation and video tutorials.
+<td>Tutorials for users, including guided video tutorials.
 </td>
 </tr>
 <tr>
