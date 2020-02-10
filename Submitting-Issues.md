@@ -16,11 +16,11 @@ Most issues submitted will be Bug Reports. To qualify as a bug, the issue needs 
 
 Please use [this form](https://github.com/buddyboss/buddyboss-platform/issues/new?assignees=&labels=bug&template=2-bug-report.md&title=) to submit a Bug Report. 
 
+**Important** - In the right side of the form, you will see an area where you can add metadata to the issue, including Assignees, Labels, and Project. It is absolutely critical that you select "BuddyBoss Platform" from the Project dropdown. This is the only way to get the issue to display on our [Project Board](https://github.com/buddyboss/buddyboss-platform/projects/1). If you skip this step, we may go a long time without noticing your issue.
+
 When you are in the form, you will see that we provide a templated structure for the issue. Please follow our structure exactly, to help developers figure out how to understand and replicate the issue. If you don't have anything to add to a particular section, leave the section title and replace the helper text with "None".
 
 It is critical that you explain what the problem is, step by step instructions for how to reproduce it, and what the correct expected behavior should be. If any of this information is missing we will reject the issue. If possible, please also add screenshots and/or videos to help explain the issue. If there is an associated support ticket, please paste the ticket ID for our reference. This information is all helpful for developers.
-
-**Important** - In the right side of the form, you will see an area where you can add metadata to the issue, including Assignees, Labels, and Project. It is absolutely critical that you select "BuddyBoss Platform" from the Project dropdown. This is the only way to get the issue to display on our [Project Board](https://github.com/buddyboss/buddyboss-platform/projects/1). If you skip this step, we may go a long time without noticing your issue.
 
 ## New Enhancement
 
@@ -33,11 +33,11 @@ If you are asking for a totally new component, or major additions to an existing
 
 Please use [this form](https://github.com/buddyboss/buddyboss-platform/issues/new?assignees=&labels=feature%3A+enhancement&template=3-enhancement.md&title=) to submit a New Enhancement.
 
+**Important** - In the right side of the form, you will see an area where you can add metadata to the issue, including Assignees, Labels, and Project. It is absolutely critical that you select "BuddyBoss Platform" from the Project dropdown. This is the only way to get the issue to display on our [Project Board](https://github.com/buddyboss/buddyboss-platform/projects/1). If you skip this step, we may go a long time without noticing your issue.
+
 When you are in the form, you will see that we provide a templated structure for the issue. Please follow our structure exactly, to help developers figure out how to understand and replicate the issue. If you don't have anything to add to a particular section, leave the section title and replace the helper text with "None".
 
 It is critical that you explain what the problem is, step by step instructions for how to reproduce it, and what the correct expected behavior should be. If any of this information is missing we will reject the issue. If possible, please also add screenshots and/or videos to help explain the issue. If there is an associated support ticket, please paste the ticket ID for our reference. This information is all helpful for developers.
-
-**Important** - In the right side of the form, you will see an area where you can add metadata to the issue, including Assignees, Labels, and Project. It is absolutely critical that you select "BuddyBoss Platform" from the Project dropdown. This is the only way to get the issue to display on our [Project Board](https://github.com/buddyboss/buddyboss-platform/projects/1). If you skip this step, we may go a long time without noticing your issue.
 
 ## New Feature (Scoped)
 
