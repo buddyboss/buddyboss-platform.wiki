@@ -13,7 +13,7 @@
 * [BuddyPress compatibility](https://github.com/buddyboss/buddyboss-platform/wiki/Backward-compatibility-with-BuddyPress)
 
 **Extending**
-* [Creating add-on plugins](https://github.com/buddyboss/buddyboss-platform/wiki/Creating-your-own-BuddyBoss-addon)
+* Creating add-on plugins
 <!-- [Creating add-on plugins](https://github.com/buddyboss/buddyboss-platform/wiki/Creating-your-own-BuddyBoss-addon) -->
 
 **Resources**
@@ -23,3 +23,4 @@
 * [Platform Release Notes](https://www.buddyboss.com/resources/buddyboss-platform-releases/)
 * [Theme Release Notes](https://www.buddyboss.com/resources/buddyboss-theme-releases/)
 * Roadmap (coming soon)
+<!-- [Development Roadmap](https://www.buddyboss.com/roadmap/) -->
