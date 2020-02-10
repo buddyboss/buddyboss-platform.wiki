@@ -2,3 +2,7 @@ We are using a [Github Project Board](https://help.github.com/en/github/managing
 
 Our project board:
 [https://github.com/buddyboss/buddyboss-platform/projects/1](https://github.com/buddyboss/buddyboss-platform/projects/1)
+
+Our board is following a Kanban format, meaning cards are visually moving through columns from left to right across the board, with each column indicating the card's current status. Below is an explanation of each column
+
+Every time someone [submits a new issue](https://github.com/buddyboss/buddyboss-platform/wiki/Submitting-Issues), the issue is automatically added to the 'New Issues' column.
