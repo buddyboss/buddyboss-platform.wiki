@@ -14,11 +14,20 @@ Most issues submitted will be Bug Reports. To qualify as a bug, the issue needs 
 * The issue is only reproducible with BuddyBoss Platform activated
 * The issue also occurs when BuddyBoss Theme is disabled
 
-Please use [this form](https://github.com/buddyboss/buddyboss-platform/issues/new?assignees=&labels=bug&template=2-bug-report.md&title=) to submit a bug report. When you are in the form, you will see that we provide a templated structure for the issue. Please follow our structure exactly, to help developers figure out how to understand and replicate the issue. If you don't have anything to add to a particular section, leave the section title and replace the helper text with "None".
+Please use [this form](https://github.com/buddyboss/buddyboss-platform/issues/new?assignees=&labels=bug&template=2-bug-report.md&title=) to submit a Bug Report. When you are in the form, you will see that we provide a templated structure for the issue. Please follow our structure exactly, to help developers figure out how to understand and replicate the issue. If you don't have anything to add to a particular section, leave the section title and replace the helper text with "None".
 
 It is critical that you explain what the problem is, step by step instructions for how to reproduce it, and what the correct expected behavior should be. If any of this information is missing we will reject the issue. If possible, please also add screenshots and/or videos to help explain the issue. If there is an associated support ticket, please paste the ticket ID for our reference. This information is all helpful for developers.
 
 ## New Enhancement
+
+If an existing feature is working correctly, but needs some minor adjustments to its functionality, then you might submit the issue as a New Enhancement rather than a bug. The following are examples of New Enhancements:
+* Requesting to add a hook or action
+* Requesting to improve the frontend visual output of some functionality
+* Slight modifications to functionality
+
+If you are asking for a totally new component, or major additions to an existing component, this would actually be considered as a Feature Request, and should not be added as a New Enhancement, and we will probably reject the issue.
+
+Please use [this form](https://github.com/buddyboss/buddyboss-platform/issues/new?assignees=&labels=feature%3A+enhancement&template=3-enhancement.md&title=) to submit a New Enhancement.
 
 ## New Feature (Scoped)
 
