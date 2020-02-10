@@ -4,7 +4,7 @@ In Github, every issue gets solved by submitting a [pull request](https://help.g
 
 We use the `good first issue` label to mark issues that are suitable for new contributors. You can find all the issues with this label [here](https://github.com/buddyboss/buddyboss-platform/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22). 
 
-When you see an issue that needs to be worked on, the first thing you should do is to create a new branch from `dev`, making sure to [follow our branch naming standards](https://github.com/buddyboss/buddyboss-platform/wiki/BuddyBoss-Platform-Git-Flow#branch-naming). You will need to publish this branch, and then you can create your pull request using [this form](https://github.com/buddyboss/buddyboss-platform/compare).
+When you see an issue that needs to be worked on, the first thing you should do is to create a new branch from `dev`, making sure to [follow our branch naming standards](https://github.com/buddyboss/buddyboss-platform/wiki/BuddyBoss-Platform-Git-Flow#branch-naming). You will need to publish this branch, and then you can create your pull request using [this form](https://github.com/buddyboss/buddyboss-platform/compare). Follow the below checklist.
 
 ## Pull Request Guidelines
 
