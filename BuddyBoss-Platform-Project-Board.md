@@ -28,7 +28,7 @@ Below is an explanation of each column:
 <td>When the BuddyBoss staff adds fully scoped features, the associated issues are added to the 'New Features' column.</td>
 </tr>
 <tr>
-<td><strong>New Issue</strong></td>
+<td><strong>New Issues</strong></td>
 <td>When people <a href="https://github.com/buddyboss/buddyboss-platform/wiki/Submitting-Issues">submit new issues</a>, the issues are automatically added to the 'New Issues' column. The issues remain in this column until their associated pull requests (fixes) get merged.</td>
 </tr>
 <tr>
