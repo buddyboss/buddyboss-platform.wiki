@@ -1,1 +1,1 @@
-stub
+We are using a [Github Project Board](https://help.github.com/en/github/managing-your-work-on-github/about-project-boards) to organize all of the issues and pull requests visually.
