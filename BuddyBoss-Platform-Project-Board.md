@@ -1,6 +1,6 @@
 ## Table of Contents
-* Link
-* Link
+* [Our Project Board](https://github.com/buddyboss/buddyboss-platform/wiki/BuddyBoss-Platform-Project-Board#our-project-board)
+* [Explanation of each column](https://github.com/buddyboss/buddyboss-platform/wiki/BuddyBoss-Platform-Project-Board#explanation-of-each-column)
 
 ## Our Project Board
 
