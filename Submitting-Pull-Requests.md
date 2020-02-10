@@ -22,4 +22,5 @@ When you see an issue that needs to be worked on, the first thing you should do 
 - Ensure that your code supports the minimum supported versions of PHP and WordPress; this is shown at the top of the [readme.txt](https://github.com/buddyboss/buddyboss-platform/blob/dev/src/readme.txt) file.
 - Set `WP_DEBUG` to 'true' in your wp-config.php file while testing.
 - Make sure the default `grunt` task passes.
+- Make sure to explain in the pull request description how to test your changes.
 - Once you believe the pull request is finished, move it into the 'Needs Review' column and add the `Needs Review` label to it. Our developers will review it and either approve it or request changes.
