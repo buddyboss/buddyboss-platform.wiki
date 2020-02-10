@@ -37,11 +37,11 @@ Below is an explanation of each column:
 </tr>
 <tr>
 <td><strong>Needs Review</strong></td>
-<td>Column Description</td>
+<td>When a developer believes their pull request has resolved the issue, they will manually move the pull request into the 'Needs Review' column, and request another developer to approve the PR.</td>
 </tr>
 <tr>
 <td><strong>Approved by Reviewer(s)</strong></td>
-<td>Column Description</td>
+<td>When a developer reviews and approves another developer's pull request, that pull request will automatically move into the 'Approved by Reviewer(s)' column.</td>
 </tr>
 <tr>
 <td><strong>Merged for Release</strong></td>
