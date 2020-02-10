@@ -45,11 +45,11 @@ Below is an explanation of each column:
 </tr>
 <tr>
 <td><strong>Merged for Release</strong></td>
-<td>Once a developer has approved a pull request, it becomes possible for the fix to be merged into the base DEV branch. When the fix is merged, the pull request will automatically move into the 'Merged for Release (dev branch)' column.</td>
+<td>Once a developer has approved a pull request, it becomes possible for the fix to be merged into the base DEV branch. When the fix is merged, the pull request and its associated issues will automatically move into the 'Merged for Release (dev branch)' column.</td>
 </tr>
 <tr>
 <td><strong>Released</strong></td>
-<td>Column Description</td>
+<td>When the BuddyBoss staff pushes out an official <a href="https://www.buddyboss.com/resources/buddyboss-platform-releases/">release</a>, all of the issues and pull requests for that release are moved into the 'Released' column. We periodically archive older items from this column.</td>
 </tr>
 </tbody>
 </table>
