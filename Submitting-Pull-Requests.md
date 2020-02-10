@@ -1,1 +1,1 @@
-stub
+In Github, every issue gets solved by submitting a [pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests). A pull request is created from a new branch, that contains code for fixing an existing issue.
