@@ -17,11 +17,11 @@ Below is an explanation of each column:
 <tbody>
 <tr>
 <td><strong>New Features</strong></td>
-<td>Column Description</td>
+<td>When the BuddyBoss staff adds fully scoped features, the associated issues are added to the 'New Features' column.</td>
 </tr>
 <tr>
 <td><strong>New Issue</strong></td>
-<td>Every time someone <a href="https://github.com/buddyboss/buddyboss-platform/wiki/Submitting-Issues">submits a new issue</a>, the issue is automatically added to the 'New Issues' column.</td>
+<td>When people <a href="https://github.com/buddyboss/buddyboss-platform/wiki/Submitting-Issues">submits new issues</a>, the issues are automatically added to the 'New Issues' column.</td>
 </tr>
 <tr>
 <td><strong>In Progress</strong></td>
