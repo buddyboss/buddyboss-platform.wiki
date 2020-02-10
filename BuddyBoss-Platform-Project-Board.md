@@ -21,7 +21,7 @@ Below is an explanation of each column:
 </tr>
 <tr>
 <td><strong>New Issue</strong></td>
-<td>Every time someone [submits a new issue](https://github.com/buddyboss/buddyboss-platform/wiki/Submitting-Issues), the issue is automatically added to the 'New Issues' column.</td>
+<td>Every time someone <a href="https://github.com/buddyboss/buddyboss-platform/wiki/Submitting-Issues">submits a new issue</a>, the issue is automatically added to the 'New Issues' column.</td>
 </tr>
 <tr>
 <td><strong>In Progress</strong></td>
