@@ -1,3 +1,7 @@
+## Table of Contents
+* [Github Pull Requests](https://github.com/buddyboss/buddyboss-platform/wiki/Submitting-Pull-Requests#github-pull-requests)
+* [Pull Request Guidelines](https://github.com/buddyboss/buddyboss-platform/wiki/Submitting-Pull-Requests#pull-request-guidelines)
+
 ## Github Pull Requests
 
 In Github, every issue gets solved by submitting a [pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests). A pull request is created from a new branch, that contains code for fixing an existing issue. It is called a "pull request" because you are requesting for the project owner to pull changes from your fork.
