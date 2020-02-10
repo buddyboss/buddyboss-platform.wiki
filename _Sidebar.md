@@ -2,6 +2,7 @@
 * [How to contribute](https://github.com/buddyboss/buddyboss-platform/blob/master/.github/CONTRIBUTING.md)
 * [Set up development environment](https://github.com/buddyboss/buddyboss-platform/wiki/How-to-set-up-BuddyBoss-development-environment)
 * [Our Git Flow](https://github.com/buddyboss/buddyboss-platform/wiki/BuddyBoss-Platform-Git-Flow)
+* Our Project Board
 * [Submitting Issues](https://github.com/buddyboss/buddyboss-platform/wiki/Submitting-Issues)
 * [Submitting Pull Requests](https://github.com/buddyboss/buddyboss-platform/wiki/Submitting-Pull-Requests)
 * [SCSS and JS minification](https://github.com/buddyboss/buddyboss-platform/wiki/Minification-of-SCSS-and-JS)
