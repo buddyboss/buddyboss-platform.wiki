@@ -29,11 +29,11 @@ Below is an explanation of each column:
 </tr>
 <tr>
 <td><strong>New Issue</strong></td>
-<td>When people <a href="https://github.com/buddyboss/buddyboss-platform/wiki/Submitting-Issues">submits new issues</a>, the issues are automatically added to the 'New Issues' column.</td>
+<td>When people <a href="https://github.com/buddyboss/buddyboss-platform/wiki/Submitting-Issues">submit new issues</a>, the issues are automatically added to the 'New Issues' column.</td>
 </tr>
 <tr>
 <td><strong>In Progress</strong></td>
-<td>Column Description</td>
+<td>When people <a href="https://github.com/buddyboss/buddyboss-platform/wiki/Submitting-Pull-Requests">submit pull requests</a>, for fixing issues, those pull requests are automatically added to the 'In Progress' column. The associated issues remain in the 'New Issues' column until the pull requests are merged.</td>
 </tr>
 <tr>
 <td><strong>Needs Review</strong></td>
