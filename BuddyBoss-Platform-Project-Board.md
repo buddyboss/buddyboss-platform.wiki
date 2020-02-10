@@ -40,7 +40,7 @@ Below is an explanation of each column:
 <td>When a developer believes their pull request has resolved the issue, they will manually move the pull request into the 'Needs Review' column, and request another developer to review the pull request.</td>
 </tr>
 <tr>
-<td><strong>Approved</strong></td>
+<td><strong>Approved by Reviewer(s)</strong></td>
 <td>When a developer reviews and approves another developer's pull request, that pull request will automatically move into the 'Approved by Reviewer(s)' column.</td>
 </tr>
 <tr>
