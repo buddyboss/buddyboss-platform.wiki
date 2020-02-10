@@ -16,6 +16,6 @@ When you see an issue that needs to be worked on, the first thing you should do 
 - When committing changes, reference your issue number (#1234) and include a note about the fix.
 - Follow the [WordPress Coding Standards](https://make.wordpress.org/core/handbook/coding-standards/).
 - Ensure that your code supports the minimum supported versions of PHP and WordPress; this is shown at the top of the readme.txt file.
-- Set `WP_DEBUG` to 'true' in your `wp-config.php` file while testing.
+- Set `WP_DEBUG` to `true` in your `wp-config.php` file while testing.
 - Make sure the default `grunt` task passes.
 - Once you believe the pull request is finished, move it into the 'Needs Review' column and add the `Needs Review` label to it.
