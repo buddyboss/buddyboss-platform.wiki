@@ -9,8 +9,9 @@ When you see an issue that needs to be worked on, the first thing you should do 
 ## Pull Request Guidelines
 
 - Follow our [branch naming standards](https://github.com/buddyboss/buddyboss-platform/wiki/BuddyBoss-Platform-Git-Flow#branch-naming) when creating your branch.
-- The 'base' branch should always be `dev` and the 'compare' branch should be your newly created branch.
-- After creating branch, make a code review request for that branch first so that we know you are working on this feature or fix. Connect the pull request to an issue by adding the text `Fixes #1234` (use the actual issue number) in the pull request description.
+- After creating your branch, make a pull request for that branch first so that we know you are working on this feature or fix. 
+  - The 'base' branch should always be `dev` and the 'compare' branch should be your newly created branch.
+  - Connect the pull request to an issue by adding the text `Fixes #1234` (use the actual issue number) in the pull request description.
 - When committing changes, reference your issue number (#1234) and include a note about the fix.
 - Follow the [WordPress Coding Standards](https://make.wordpress.org/core/handbook/coding-standards/).
 - Ensure that your code supports the minimum supported versions of PHP and WordPress; this is shown at the top of the readme.txt file.
