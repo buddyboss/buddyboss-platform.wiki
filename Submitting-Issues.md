@@ -1,9 +1,9 @@
 ## Table of Contents
 
-* item
-* item
-* item
-* item
+* [Github Issues](https://github.com/buddyboss/buddyboss-platform/wiki/Submitting-Issues#github-issues)
+* [Bug Report](https://github.com/buddyboss/buddyboss-platform/wiki/Submitting-Issues#bug-report)
+* [New Enhancement](https://github.com/buddyboss/buddyboss-platform/wiki/Submitting-Issues#new-enhancement)
+* [New Feature (Scoped)](https://github.com/buddyboss/buddyboss-platform/wiki/Submitting-Issues#new-feature-scoped)
 
 ## Github Issues
 
