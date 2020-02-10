@@ -14,21 +14,13 @@ Most issues submitted will be Bug Reports. To qualify as a bug, the issue needs 
 * The issue is only reproducible with BuddyBoss Platform activated
 * The issue also occurs when BuddyBoss Theme is disabled
 
-Please use [this form](https://github.com/buddyboss/buddyboss-platform/issues/new?assignees=&labels=bug&template=2-bug-report.md&title=) to submit a bug report. When you are in the form, you will see we provide a templated structure for the issue. Please follow that structure, to help developers figure out how to understand and replicate the issue.
+Please use [this form](https://github.com/buddyboss/buddyboss-platform/issues/new?assignees=&labels=bug&template=2-bug-report.md&title=) to submit a bug report. When you are in the form, you will see we provide a templated structure for the issue. Please follow our structure exactly, to help developers figure out how to understand and replicate the issue. If you don't have anything to add to a particular section, just type "None".
 
 **Describe the bug, To Reproduce, Expected behavior**
 
 It is critical that you explain what the problem is, step by step instructions for how to reproduce it, and what the correct expected behavior should be. If any of this information is missing we will reject the issue.
 
-**Screenshots**
-
-If possible, please also add screenshots and/or videos to help explain the issue. If you don't have anything to add in this section, just type "None".
-
-**Support ticket links**
-
-If there is an associated support ticket, please paste the ticket ID for our reference. If you don't have anything to add in this section, just type "None". 
-
-
+If possible, please also add screenshots and/or videos to help explain the issue. If there is an associated support ticket, please paste the ticket ID for our reference. This information is all helpful for developers.
 
 ## New Enhancement
 
