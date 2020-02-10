@@ -16,7 +16,7 @@ Below is an explanation of each column:
 </thead>
 <tbody>
 <tr>
-<td><strong>Column Name</td>
+<td><strong>New Features</strong></td>
 <td>Column Description</td>
 </tr>
 <tr>
@@ -24,31 +24,23 @@ Below is an explanation of each column:
 <td>Every time someone [submits a new issue](https://github.com/buddyboss/buddyboss-platform/wiki/Submitting-Issues), the issue is automatically added to the 'New Issues' column.</td>
 </tr>
 <tr>
-<td><strong>Column Name</td>
+<td><strong>In Progress</strong></td>
 <td>Column Description</td>
 </tr>
 <tr>
-<td><strong>Column Name</td>
+<td><strong>Needs Review</strong></td>
 <td>Column Description</td>
 </tr>
 <tr>
-<td><strong>Column Name</td>
+<td><strong>Approved by Reviewer(s)</strong></td>
 <td>Column Description</td>
 </tr>
 <tr>
-<td><strong>Column Name</td>
+<td><strong>Merged for Release</strong></td>
 <td>Column Description</td>
 </tr>
 <tr>
-<td><strong>Column Name</td>
-<td>Column Description</td>
-</tr>
-<tr>
-<td><strong>Column Name</td>
-<td>Column Description</td>
-</tr>
-<tr>
-<td><strong>Column Name</td>
+<td><strong>Released</strong></td>
 <td>Column Description</td>
 </tr>
 </tbody>
