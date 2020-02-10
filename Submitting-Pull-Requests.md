@@ -11,7 +11,7 @@ When you see an issue that needs to be worked on, the first thing you should do 
 - The 'base' branch should always be `dev` and the 'compare' branch should be your newly created branch.
     - If you are not familiar with branching please read [_A successful Git branching model_](http://nvie.com/posts/a-successful-git-branching-model/) before you go any further.
 - Follow our [branch naming standards](https://github.com/buddyboss/buddyboss-platform/wiki/BuddyBoss-Platform-Git-Flow#branch-naming).
-- Connect the pull request to an issue by adding the text 'Fixes #ISSUE_NUMBER' in the description.
+- Connect the pull request to an issue by adding the text `Fixes #ISSUE_NUMBER` in the description.
 - Follow the [WordPress Coding Standards](https://make.wordpress.org/core/handbook/coding-standards/).
 - Make sure the default `grunt` task passes.
 - After creating branch, make a code review request for that branch first so that we know you are working on this feature or fix.
