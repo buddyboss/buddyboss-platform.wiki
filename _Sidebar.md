@@ -13,8 +13,7 @@
 * [BuddyPress compatibility](https://github.com/buddyboss/buddyboss-platform/wiki/Backward-compatibility-with-BuddyPress)
 
 **Extending**
-* Creating add-on plugins (coming soon)
-<!-- [Creating add-on plugins](https://github.com/buddyboss/buddyboss-platform/wiki/Creating-your-own-BuddyBoss-addon) -->
+* [Creating add-on plugins](https://github.com/buddyboss/buddyboss-platform/wiki/Creating-your-own-BuddyBoss-addon)
 
 **Resources**
 * [Github Project](https://github.com/buddyboss/buddyboss-platform/projects/1)
