@@ -21,4 +21,4 @@
 * [End-user documentation](https://www.buddyboss.com/resources/docs/)
 * [Platform Release Notes](https://www.buddyboss.com/resources/buddyboss-platform-releases/)
 * [Theme Release Notes](https://www.buddyboss.com/resources/buddyboss-theme-releases/)
-* [Development Roadmap](https://www.buddyboss.com/roadmap/)
+* [Roadmap](https://www.buddyboss.com/roadmap/)
