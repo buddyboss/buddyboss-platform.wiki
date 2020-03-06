@@ -30,7 +30,7 @@ You may also be interested in referencing the following resources:
 <td>View the features and changed files from each release.</td>
 </tr>
 <tr>
-<td><strong>Roadmap (coming soon)</a></td>
+<td><strong><a href="https://www.buddyboss.com/roadmap/">Roadmap</a></strong></td>
 <td>Where we post about future plans and work in progress.</td>
 </tr>
 <tr>
