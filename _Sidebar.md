@@ -14,6 +14,7 @@
 
 **Extending**
 * [Creating add-on plugins](https://github.com/buddyboss/buddyboss-platform/wiki/Creating-your-own-BuddyBoss-addon)
+* [REST API](https://www.buddyboss.com/resources/api/)
 
 **Resources**
 * [Github Project](https://github.com/buddyboss/buddyboss-platform/projects/1)
