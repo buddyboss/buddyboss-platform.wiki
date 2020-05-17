@@ -34,6 +34,10 @@ You may also be interested in referencing the following resources:
 <td>Where we post about future plans and work in progress.</td>
 </tr>
 <tr>
+<td><strong><a href="https://www.buddyboss.com/resources/api/">REST API</a></strong></td>
+<td>Read the API developer documentation.</td>
+</tr>
+<tr>
 <td><strong><a href="https://github.com/buddyboss/buddyboss-platform/blob/master/.github/CONTRIBUTING.md">How to contribute</a></strong></td>
 <td>How to contribute to BuddyBoss Platform core.</td>
 </tr>
