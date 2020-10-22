@@ -14,7 +14,7 @@ When you see an issue that needs to be worked on, the first thing you should do 
 
 - Follow our [branch naming standards](https://github.com/buddyboss/buddyboss-platform/wiki/BuddyBoss-Platform-Git-Flow#branch-naming) when creating your branch.
 - After creating your branch, [make a pull request](https://github.com/buddyboss/buddyboss-platform/compare) for that branch first so that we know you are working on this bug fix or feature. 
-  - The 'base' branch should always be `dev` and the 'compare' branch should be your newly created branch.
+  - The 'base' branch should always be `release` and the 'compare' branch should be your newly created branch.
   - Connect the pull request to an issue by adding the text `Fixes #1234` (using the actual issue number) in the pull request description. This ties the pull request to the issue in Github. To confirm it worked, go to the issue and you should see the text `May be fixed by #456`.
   - The 'Project' for the pull request needs to be manually assigned to 'BuddyBoss Platform'. Otherwise the pull request will not display on our [Project Board](https://github.com/buddyboss/buddyboss-platform/wiki/BuddyBoss-Platform-Project-Board) and we will miss it!
 - When committing changes, reference your issue number (#1234) and include a note about the fix.
