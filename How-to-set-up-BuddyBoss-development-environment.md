@@ -43,6 +43,8 @@ Once installed, your HEAD branch should be automatically set to `dev` branch. Th
 ## Install dependencies and generate assets
 To install BuddyBoss Platform dependencies (this includes Grunt that is used to generated minified versions of the SCSS and JS files), navigate in Terminal to your `buddyboss-platform` repository directory, then run:
 
+<pre>$ composer install</pre>
+
 <pre>$ npm install</pre>
 
 To automatically rebuild the assets whenever a JS or SCSS file is modified run:
